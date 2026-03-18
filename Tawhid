@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete Packaging Courses Hub</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+body{background:#f4f7fb;}
+header{background:#111;color:#fff;padding:20px;text-align:center;font-size:24px;font-weight:bold;}
+.hero{background:linear-gradient(135deg,#2563eb,#22d3ee);color:#fff;text-align:center;padding:60px 20px;}
+.hero h1{font-size:36px;} .hero p{margin-top:10px;font-size:18px;}
+.container{max-width:1200px;margin:auto;padding:40px 20px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,0.1);transition:0.4s;transform:translateY(40px);opacity:0;}
+.card.show{transform:translateY(0);opacity:1;}
+.card:hover{transform:translateY(-10px) scale(1.02);box-shadow:0 15px 30px rgba(16,163,255,0.3);}
+.card img{width:100%;height:180px;object-fit:cover;}
+.card-content{padding:15px;}
+.card h3{margin:10px 0 5px 0;font-size:18px;}
+.rating{color:#f59e0b;font-size:14px;}
+.students{font-size:13px;color:gray;}
+.price{color:#2563eb;font-weight:bold;margin-top:6px;}
+.btn{display:block;margin-top:10px;padding:10px;text-align:center;background:#2563eb;color:#fff;border-radius:6px;text-decoration:none;transition:0.3s;}
+.btn:hover{background:#1e40af;transform:scale(1.05);}
+footer{background:#111;color:#fff;text-align:center;padding:15px;margin-top:40px;}
+</style>
+</head>
+<body>
+
+<header>📦 Complete Packaging Courses Hub</header>
+
+<section class="hero">
+<h1>শিখো প্যাকেজিং সবধরনের প্রোডাক্টের জন্য</h1>
+<p>সবকটি কোর্স একসাথে, হাজারো শিক্ষার্থী ইতিমধ্যেই শিখছে</p>
+</section>
+
+<section class="container">
+<h2 style="text-align:center;margin-bottom:30px;">🔥 আমাদের সকল কোর্স</h2>
+
+<div class="grid">
+
+<!-- 1. খাবার এবং হোম-মেড আইটেম প্যাকেটিং -->
+<div class="card">
+<img src="https://picsum.photos/300/200?sig=201" alt="মসলার প্যাকেটিং">
+<div class="card-content">
+<h3>মসলার প্যাকেটিং</h3>
+<div class="rating">⭐⭐⭐⭐⭐ 4.9</div>
+<div class="students">👨‍🎓 28,000+ শিক্ষার্থী</div>
+<p>ছোট ব্যাগে মসলা, চা, ডাল ইত্যাদি প্যাক করা</p>
+<div class="price">৳1200</div>
+<a href="#" class="btn">Enroll Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?sig=202" alt="ক্যান্ডি প্যাকিং">
+<div class="card-content">
+<h3>ক্যান্ডি ও চকলেট প্যাকিং</h3>
+<div class="rating">⭐⭐⭐⭐⭐ 4.8</div>
+<div class="students">👨‍🎓 24,500+ শিক্ষার্থী</div>
+<p>পার্টি প্যাক বা ছোট থলে বানানো</p>
+<div class="price">৳1100</div>
+<a href="#" class="btn">Enroll Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?sig=203" alt="হোম-মেড কেক / বিস্কুট প্যাকিং">
+<div class="card-content">
+<h3>হোম-মেড কেক / বিস্কুট প্যাকিং</h3>
+<div class="rating">⭐⭐⭐⭐⭐ 4.9</div>
+<div class="students">👨‍🎓 26,700+ শিক্ষার্থী</div>
+<p>কেক, পেস্ট্রি বা বেকড আইটেম সুন্দরভাবে প্যাক করা</p>
+<div class="price">৳1300</div>
+<a href="#" class="btn">Enroll Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?sig=204" alt="ড্রায় ফ্রুটস ও বাদাম প্যাকিং">
+<div class="card-content">
+<h3>ড্রায় ফ্রুটস ও বাদাম প্যাকিং</h3>
+<div class="rating">⭐⭐⭐⭐ 4.7</div>
+<div class="students">👨‍🎓 22,300+ শিক্ষার্থী</div>
+<p>প্যাকেট তৈরি করে বিক্রি করা শিখো</p>
+<div class="price">৳1250</div>
+<a href="#" class="btn">Enroll Now</a>
+</div></div>
+
+<!-- 2. ক্রাফটস ও হ্যান্ডমেড প্রোডাক্ট প্যাকেটিং -->
+<div class="card">
+<img src="https://picsum.photos/300/200?sig=205" alt="হ্যান্ডমেড জুয়েলারি প্যাকিং">
+<div class="card-content">
+<h3>হ্যান্ডমেড জুয়েলারি প্যাকিং</h3>
+<div class="rating">⭐⭐⭐⭐⭐ 4.9</div>
+<div class="students">👨‍🎓 18,900+ শিক্ষার্থী</div>
+<p>রিং, ব্রেসলেট, ইয়াররিং সুন্দরভাবে থলে বা বাক্সে প্যাক করা</p>
+<div class="price">৳1400</div>
+<a href="#" class="btn">Enroll Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?sig=206" alt="হ্যান্ডমেড সোয়াবাট / ক্যান্ডেল প্যাকিং">
+<div class="card-content">
+<h3>হ্যান্ডমেড সোয়াবাট / ক্যান্ডেল প্যাকিং</h3>
+<div class="rating">⭐⭐⭐⭐⭐ 4.8</div>
+<div class="students">👨‍🎓 16,500+ শিক্ষার্থী</div>
+<p>সুন্দর কাগজ বা বক্সে প্যাক করা শেখো</p>
+<div class="price">৳1350</div>
+<a href="#" class="btn">Enroll Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?sig=207" alt="হ্যান্ডমেড গিফট আইটেম প্যাকিং">
+<div class="card-content">
+<h3>হ্যান্ডমেড গিফট আইটেম প্যাকিং</h3>
+<div class="rating">⭐⭐⭐⭐⭐ 5.0</div>
+<div class="students">👨‍🎓 14,800+ শিক্ষার্থী</div>
+<p>কার্ড, ডেকোরেশন, ছোট উপহার সুন্দরভাবে প্যাক করা</p>
+<div class="price">৳1500</div>
+<a href="#" class="btn">Enroll Now</a>
+</div></div>
+
+<!-- 3. বিউটি ও পারসোনাল কেয়ার পণ্য প্যাকিং -->
+<div class="card">
+<img src="https://picsum.photos/300/200?sig=208" alt="সাবান, ক্রিম, লিপ বাম প্যাকিং">
+<div class="card-content">
+<h3>বিউটি পণ্য প্যাকিং</h3>
+<div class="rating">⭐⭐⭐⭐⭐ 4.8</div>
+<div class="students">👨‍🎓 19,200+ শিক্ষার্থী</div>
+<p>সাবান, হ্যান্ড ক্রিম বা লিপ বাম প্যাকিং শেখো</p>
+<div class="price">৳1450</div>
+<a href="#" class="btn">Enroll Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?sig=209" alt="হেয়ার অয়েল বা কসমেটিক প্যাকিং">
+<div class="card-content">
+<h3>হেয়ার অয়েল / কসমেটিক প্যাকিং</h3>
+<div class="rating">⭐⭐⭐⭐⭐ 4.8</div>
+<div class="students">👨‍🎓 17,900+ শিক্ষার্থী</div>
+<p>হেয়ার অয়েল বা কসমেটিক প্রোডাক্ট সুন্দরভাবে প্যাক করা শেখো</p>
+<div class="price">৳1500</div>
+<a href="#" class="btn">Enroll Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?sig=210" alt="নেইল আর্ট / মেকআপ প্রোডাক্ট প্যাকিং">
+<div class="card-content">
+<h3>নেইল আর্ট / মেকআপ প্রোডাক্ট প্যাকিং</h3>
+<div class="rating">⭐⭐⭐⭐ 4.7</div>
+<div class="students">👨‍🎓 15,700+ শিক্ষার্থী</div>
+<p>নেইল আর্ট বা মেকআপ প্রোডাক্ট সুন্দরভাবে প্যাক করা</p>
+<div class="price">৳1350</div>
+<a href="#" class="btn">Enroll Now</a>
+</div></div>
+
+<!-- 4. সাধারণ ছোট প্যাকেটিং কাজ -->
+<div class="card">
+<img src="https://picsum.photos/300/200?sig=211" alt="পেপার ব্যাগ ফোল্ডিং">
+<div class="card-content">
+<h3>ছোট প্যাকেটিং কাজ ১</h3>
+<div class="rating">⭐⭐⭐⭐ 4.7</div>
+<div class="students">👨‍🎓 14,200+ শিক্ষার্থী</div>
+<p>পেপার ব্যাগ ফোল্ডিং এবং সিল করা</p>
+<div class="price">৳1100</div>
+<a href="#" class="btn">Enroll Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?sig=212" alt="লেবেলিং / স্টিকার লাগানো">
+<div class="card-content">
+<h3>ছোট প্যাকেটিং কাজ ২</h3>
+<div class="rating">⭐⭐⭐⭐ 4.7</div>
+<div class="students">👨‍🎓 12,900+ শিক্ষার্থী</div>
+<p>লেবেলিং / স্টিকার লাগানো প্যাকেটের ওপর</p>
+<div class="price">৳1150</div>
+<a href="#" class="btn">Enroll Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?sig=213" alt="রঙিন বক্স / থলে ফিলাপিং">
+<div class="card-content">
+<h3>ছোট প্যাকেটিং কাজ ৩</h3>
+<div class="rating">⭐⭐⭐⭐ 4.8</div>
+<div class="students">👨‍🎓 13,500+ শিক্ষার্থী</div>
+<p>রঙিন বক্স বা থলে ফিলাপিং</p>
+<div class="price">৳1200</div>
+<a href="#" class="btn">Enroll Now</a>
+</div></div>
+
+</div>
+</section>
+
+<footer>© 2026 Packaging Courses Hub | All Rights Reserved</footer>
+
+<script>
+// Scroll animation
+window.addEventListener("scroll", ()=>{
+  document.querySelectorAll(".card").forEach(card=>{
+    let top=card.getBoundingClientRect().top;
+    if(top<window.innerHeight-50) card.classList.add("show");
+  });
+});
+
+// Enroll button click alert
+document.querySelectorAll(".btn").forEach(btn=>{
+  btn.addEventListener("click", function(e){
+    e.preventDefault();
+    alert("✨ আপনি এই কোর্সে নাম লেখাচ্ছেন! (Demo)");
+  });
+});
+</script>
+
+</body>
+</html>
